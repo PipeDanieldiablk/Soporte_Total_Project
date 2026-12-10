@@ -1,208 +1,248 @@
-# 📋 Página de Soporte Total – Especificación y Diagramación de Casos de Uso UML
+# Página de Soporte Total
 
 ### Servicio Nacional de Aprendizaje (SENA) | Regional Boyacá – Centro Minero
 
 **Proyecto formativo:** Página de Soporte Total  
 **Cliente:** Jesús Briceño – Propietario de Soporte Total  
-**Programa de Formación:** Tecnólogo en Análisis y Desarrollo de Software (ADSO)  
+**Programa de formación:** Tecnólogo en Análisis y Desarrollo de Software (ADSO)  
 **Ficha:** 3490984  
 **Grupo:** 3  
-**Competencia:** `220501093` - Evaluar requisitos de la solución de software de acuerdo con metodologías de análisis y estándares.  
-**Resultado de Aprendizaje (RAP):** `RAP 02` - Modelar las funciones del software de acuerdo con el informe de requisitos técnicos.
+**Competencia:** `220501093` – Evaluar requisitos de la solución de software de acuerdo con metodologías de análisis y estándares.  
+**Resultado de aprendizaje (RAP):** `RAP 02` – Modelar las funciones del software de acuerdo con el informe de requisitos técnicos.
 
 ---
 
-## 📌 1. Propósito del Repositorio
+## 1. Descripción del proyecto y propósito del repositorio
 
-Este repositorio organiza la documentación, las plantillas y los diagramas de casos de uso UML del proyecto formativo **Página de Soporte Total**, una plataforma web orientada a la gestión del inventario, la comercialización de componentes electrónicos y los servicios de reparación del establecimiento.
+### Descripción del proyecto
 
-El objetivo es articular los **Requisitos Funcionales (RF)** establecidos en la Especificación de Requisitos de Software (ERS), elaborada bajo la plantilla IEEE 830 del proyecto, con las historias de usuario, las especificaciones formales y los diagramas de interacción entre los actores y el sistema.
+Página de Soporte Total es un proyecto de desarrollo de software orientado a la gestión de inventario, la comercialización de componentes electrónicos y la prestación de servicios de reparación de dispositivos electrónicos para el establecimiento Soporte Total.
 
-### Alcance funcional de referencia
+La solución consiste en una plataforma web interactiva que permitirá al administrador gestionar productos, categorías, proveedores, compras, ventas, existencias y demás información relacionada con las operaciones del establecimiento. Los clientes podrán consultar productos y precios, acceder a los servicios de soporte, solicitar reparaciones y consultar el estado de sus dispositivos, de acuerdo con los requisitos y permisos establecidos.
 
-La siguiente agrupación organiza las funcionalidades identificadas en el IEEE y la matriz de requisitos. No sustituye la clasificación ni la codificación original de los requisitos.
+El proyecto incorpora un **Visualizador** que permitirá consultar representaciones de dispositivos electrónicos en modalidades 2D y 3D, facilitando la identificación de sus componentes y la comprensión de los procedimientos de reparación.
 
-| Área funcional | Funcionalidades contempladas |
+### Objetivo general
+
+Desarrollar una plataforma web interactiva que centralice la información del establecimiento, optimice sus procesos comerciales y administrativos y facilite la interacción de los clientes con los servicios de reparación y comercialización de componentes electrónicos.
+
+### Propósito del repositorio
+
+Este repositorio está destinado a centralizar el código fuente, la documentación técnica, los recursos del proyecto y las especificaciones de requisitos de Página de Soporte Total.
+
+La Especificación de Requisitos de Software (ERS), elaborada con base en la plantilla IEEE 830 del proyecto, y la matriz de requisitos constituyen las referencias documentales para delimitar el alcance, orientar el desarrollo y verificar el cumplimiento de las funcionalidades.
+
+### Alcance funcional
+
+| Área funcional | Descripción |
 | :--- | :--- |
 | Usuarios y seguridad | Registro de usuarios, gestión de perfiles, autenticación, recuperación de credenciales y control de acceso. |
 | Categorías | Crear, actualizar y consultar categorías de productos. |
-| Productos | Registrar, actualizar, archivar y consultar productos y su información comercial. |
+| Productos | Registrar, actualizar, archivar y consultar productos, características y precios. |
 | Proveedores | Registrar, actualizar y consultar proveedores e historial de compras. |
-| Compras | Registrar compras de insumos y productos, buscar y modificar compras registradas. |
+| Compras | Registrar, buscar y modificar compras de insumos y productos del establecimiento. |
 | Inventario y alertas | Consultar existencias, registrar entradas y salidas, actualizar stock y gestionar alertas de inventario. |
-| Ventas | Registrar, consultar y actualizar ventas, realizar cierres de caja y consultar información comercial. |
+| Ventas (POS) | Registrar, consultar y actualizar ventas, realizar cierres de caja y consultar información comercial. |
 | Métodos de pago | Registrar, consultar, actualizar y deshabilitar métodos de pago para operaciones contra entrega. |
-| Facturación y reportes | Generar facturas, consultar reportes y gestionar información de gastos, conforme a los requisitos aplicables. |
+| Facturación y reportes | Generar facturas, consultar reportes y gestionar información de gastos, según los requisitos aplicables. |
 | Devoluciones | Registrar y consultar devoluciones, gestionar su estado y actualizar existencias cuando corresponda. |
-| Soporte y reparación | Solicitar servicios de reparación y consultar el seguimiento de los dispositivos y sus estados. |
-| Visualizador | Consultar representaciones interactivas de dispositivos en modalidades 2D y 3D, incluyendo los controles correspondientes a cada modalidad. |
+| Soporte y reparación | Solicitar servicios de reparación y consultar el seguimiento y estado de los dispositivos. |
+| Visualizador | Consultar e interactuar con representaciones de dispositivos electrónicos mediante las modalidades disponibles. |
+| Copias de seguridad | Proteger la información mediante respaldos y contemplar su recuperación conforme a los requisitos de disponibilidad y las políticas del proyecto. |
 
-Las copias de seguridad, la disponibilidad, la seguridad, el rendimiento y la compatibilidad deberán considerarse conforme a los requisitos no funcionales aplicables. Si una operación de respaldo requiere interacción con un actor, deberá verificarse su requisito funcional asociado antes de modelarla como caso de uso independiente.
+Esta agrupación facilita la organización del proyecto y no modifica los códigos ni la clasificación de la matriz de requisitos. Las condiciones de rendimiento, seguridad, disponibilidad, usabilidad y compatibilidad deberán atenderse conforme a los requisitos no funcionales aplicables.
 
 ---
 
-## 📁 2. Estructura del Repositorio
+## 2. Estructura del repositorio
 
-Se propone la siguiente estructura para organizar los documentos del proyecto. Los nombres de archivo y directorios indican su destino previsto; deberán ajustarse a los archivos efectivamente incorporados al repositorio.
+La siguiente estructura propuesta organiza el código fuente, la documentación y los recursos de la plataforma. Los nombres de archivos y directorios deberán ajustarse a la implementación efectiva del proyecto.
 
 ```text
+Soporte-Total/
 ├── docs/
-│   ├── Formato_Plantilla_Casos_de_Uso_UML_SENA.pdf
 │   ├── requisitos/
 │   │   ├── IEEE830_GRUPO3_SOPORTE_TOTAL_PÁGINA.docx
 │   │   └── matriz_requisitos_soporte_total.xlsx
-│   ├── especificaciones_casos_de_uso/
-│   └── diagramas/
-│       ├── usuarios_seguridad/
-│       ├── categorias/
-│       ├── productos/
-│       ├── proveedores/
-│       ├── compras/
-│       ├── inventario_alertas/
-│       ├── ventas/
-│       ├── metodos_pago/
-│       ├── facturacion_reportes/
-│       ├── devoluciones/
-│       ├── soporte_reparacion/
-│       └── visualizador/
+│   ├── historias_usuario/
+│   ├── especificaciones_funcionales/
+│   ├── manuales/
+│   └── pruebas/
+├── frontend/
+│   ├── public/
+│   └── src/
+│       ├── components/
+│       ├── pages/
+│       ├── services/
+│       └── modules/
+│           └── visualizador/
+├── backend/
+│   └── src/
+│       ├── routes/
+│       ├── controllers/
+│       ├── services/
+│       └── models/
+├── database/
+│   └── scripts/
+├── resources/
+│   └── visualizador/
 ├── templates/
-│   ├── plantilla_caso_de_uso.md
-│   └── plantilla_caso_de_uso.docx
+│   └── plantilla_especificacion_funcional.md
+├── .gitignore
 └── README.md
 ```
 
-Los diagramas podrán almacenarse en formato editable y exportarse como PNG o SVG. Las fichas de especificación deberán conservar la identificación de los requisitos funcionales correspondientes.
+El directorio `database/` estará destinado a scripts de estructura y mantenimiento, no a credenciales ni a copias de información real de clientes. Los respaldos de producción se almacenarán fuera del repositorio, en el servicio de almacenamiento seleccionado.
+
+### Tecnologías y herramientas del proyecto
+
+| Tecnología o herramienta | Función |
+| :--- | :--- |
+| React | Desarrollo de la interfaz de usuario (frontend). |
+| Node.js | Entorno de ejecución para la lógica del servidor (backend). |
+| MySQL Community | Gestión y almacenamiento de información mediante una base de datos relacional. |
+| Enzonic | Proveedor seleccionado para el alojamiento remoto de la base de datos. |
+| Backblaze B2 | Almacenamiento en la nube de copias de seguridad. |
+| Blender | Creación y preparación de recursos tridimensionales para el Visualizador. |
+| Visual Studio Code | Edición y desarrollo de código fuente. |
+| Git | Control de versiones del proyecto. |
+| GitHub | Alojamiento del repositorio y colaboración del equipo de desarrollo. |
+
+La selección tecnológica corresponde a las decisiones técnicas del proyecto. La estructura de implementación podrá ajustarse conforme avance el desarrollo.
 
 ---
 
-## 🚀 3. Instrucciones Paso a Paso para Aprendices
+## 3. Metodología de trabajo
 
-Para diligenciar correctamente la documentación de cada caso de uso de Página de Soporte Total, se seguirá este flujo de trabajo:
+Para mantener la correspondencia entre las necesidades del cliente, los requisitos y la implementación de la plataforma, se propone el siguiente flujo de trabajo:
 
 ```text
-[1. Identificar RF] → [2. Modelar diagrama UML] → [3. Exportar imagen/SVG] → [4. Diligenciar especificación] → [5. Validar y controlar versiones]
+[1. Identificar requisitos] -> [2. Planificar funcionalidades] -> [3. Desarrollar] -> [4. Validar y documentar] -> [5. Controlar versiones]
 ```
 
-### Paso 1: Identificación y Alcance
+### Paso 1: Identificación y alcance
 
-* Revisar el apartado **3.1 Requerimientos Funcionales** del IEEE y la matriz de requisitos de Página de Soporte Total.
-* Consultar el apartado **4 Historias de Usuario** y el apartado **5.1 Diagramas de Casos de Uso** para mantener coherencia con el modelado previo.
-* Seleccionar un requisito funcional utilizando su código original, por ejemplo, `RF-CAT-01` (creación de categorías), `RFP-01` (creación de productos) o `VEN-RF-01` (registro de ventas).
-* Identificar el actor que inicia la interacción y delimitar el objetivo que pretende alcanzar.
-* Verificar las restricciones y requisitos no funcionales del apartado 3.2 que sean aplicables al caso de uso.
+- Consultar los requisitos funcionales y no funcionales de la ERS y la matriz de requisitos del proyecto.
+- Revisar las historias de usuario y las necesidades identificadas del establecimiento.
+- Seleccionar los requisitos que serán atendidos, conservando sus códigos originales.
+- Identificar las restricciones, prioridades y perfiles de usuario correspondientes.
 
-### Paso 2: Construcción del Diagrama UML
+### Paso 2: Planificación de funcionalidades
 
-* Utilizar una herramienta CASE recomendada:
-  * [Draw.io](https://app.diagrams.net/)
-  * [StarUML](https://staruml.io/)
-  * [PlantUML](https://plantuml.com/)
-  * Astah / Enterprise Architect.
-* **Reglas de Modelado UML:**
-  * **Límite del Sistema (*Boundary*):** encierra los casos de uso de Página de Soporte Total o del área funcional que se esté representando.
-  * **Actores (*Stickman*):** representan roles o sistemas externos al límite del software. Como convención visual, se podrán ubicar los actores primarios a la izquierda y los de apoyo a la derecha.
-    * **Administrador:** gestiona las funciones administrativas autorizadas del establecimiento.
-    * **Usuario o cliente:** interactúa con la plataforma según los permisos y requisitos definidos, incluyendo la consulta de productos, las solicitudes de reparación y el Visualizador.
-    * **Técnico u otros roles del establecimiento:** participan cuando el requisito funcional correspondiente establece su interacción con el sistema.
-    * Los servicios externos podrán representarse como actores secundarios cuando participen directamente en el caso de uso. MySQL, como base de datos interna de la solución, no se modelará como actor por el solo hecho de estar alojado remotamente.
-  * **Asociación:** línea continua que relaciona un actor con un caso de uso.
-  * **Relación `<<include>>`:** representa un comportamiento obligatorio incorporado al caso de uso base; la flecha discontinua apunta al caso incluido.
-  * **Relación `<<extend>>`:** representa un comportamiento adicional que se incorpora al caso de uso base bajo determinadas condiciones; la flecha discontinua apunta al caso base. No todo error o flujo alternativo requiere un caso de uso independiente.
-* Exportar el diagrama en PNG o SVG y guardar el archivo en el directorio del área correspondiente.
+- Organizar las funcionalidades por área del sistema.
+- Definir los datos de entrada, resultados esperados, validaciones y reglas de negocio.
+- Identificar las dependencias entre la interfaz, el servidor y la base de datos.
+- Distribuir las actividades entre los integrantes del equipo de desarrollo.
 
-### Paso 3: Diligenciamiento de la Ficha Técnica
+### Paso 3: Desarrollo e integración
 
-Completar los campos de la plantilla institucional con información concisa, técnica y verificable, conforme al IEEE y a la matriz de requisitos del proyecto. Describir las acciones del actor y las respuestas del sistema en su orden de ejecución, incluyendo los flujos alternativos y las postcondiciones.
+- Implementar las funcionalidades de la interfaz de usuario mediante React.
+- Desarrollar la lógica del servidor mediante Node.js e integrar la persistencia de datos con MySQL.
+- Incorporar los recursos del Visualizador y los servicios externos que correspondan.
+- Aplicar las restricciones de acceso y las validaciones definidas en los requisitos.
 
-### Paso 4: Validación y Control de Versiones
+### Paso 4: Validación y documentación
 
-Verificar la correspondencia entre los requisitos funcionales, las historias de usuario, los diagramas y las fichas técnicas. Registrar los cambios mediante Git y GitHub, conservando las versiones y los responsables de las modificaciones.
+- Verificar el cumplimiento de los requisitos funcionales y no funcionales aplicables.
+- Comprobar los resultados esperados y el manejo de datos inválidos, fallos de conexión y restricciones de acceso.
+- Registrar los resultados de las pruebas, las incidencias y las correcciones efectuadas.
+- Actualizar la documentación técnica cuando se aprueben cambios en las funcionalidades.
+
+### Paso 5: Control de versiones
+
+- Registrar las modificaciones mediante Git.
+- Mantener el repositorio de GitHub actualizado y utilizar descripciones claras en los commits.
+- Revisar los cambios antes de integrarlos a la rama principal.
+- Mantener la trazabilidad entre los cambios implementados y los requisitos correspondientes.
 
 ---
 
-## 📝 4. Plantilla de Especificación (Estructura Estándar)
+## 4. Plantilla de especificación funcional
 
-A continuación se presenta la tabla en formato Markdown lista para ser copiada y completada por cada caso de uso de Página de Soporte Total. Los códigos de caso de uso son independientes de los códigos de requisito funcional.
+La siguiente plantilla en Markdown conserva una estructura de 14 campos para documentar funcionalidades del proyecto. Es una propuesta de trabajo y no reemplaza la ERS ni la matriz original.
 
 ```markdown
 | Campo | Detalle / Especificación |
 | :--- | :--- |
-| **Código** | `CU0# - Nombre_del_caso_de_uso` |
-| **Versión** | 1.0 (Borrador / Revisión / Aprobado) |
-| **Fecha de Creación** | DD/MM/AAAA |
-| **Autor(es)** | Nombres y apellidos de los aprendices responsables |
-| **Requisito(s) Asociado(s)** | Código original y descripción del RF según el IEEE y la matriz (ej. `RF-CAT-01` - Gestionar la creación de categorías). |
-| **Descripción** | Resumen conciso del objetivo y resultado del caso de uso. |
-| **Actor(es)** | **Principal:** Rol que inicia la interacción.<br>**Secundario(s):** Roles o servicios externos que participan, cuando corresponda. |
-| **Precondiciones** | Requisitos y estados previos necesarios antes de ejecutar el flujo (ej. sesión activa y permisos, cuando sean exigidos). |
-| **Flujo Normal (Principal)** | **Ejemplo: Crear categoría (`RF-CAT-01`).**<br>1. El actor autorizado selecciona la opción de crear categoría.<br>2. El sistema presenta el formulario.<br>3. El actor ingresa el nombre, descripción y estado.<br>4. El sistema valida los datos y verifica que el nombre no esté duplicado.<br>5. El actor confirma la operación.<br>6. El sistema guarda la categoría y muestra la confirmación. |
-| **Flujo Alternativo / Excepciones** | **4a. Datos inválidos:** el sistema informa los datos que deben corregirse y no registra la categoría.<br>**4b. Nombre duplicado:** el sistema notifica la duplicidad e impide el registro.<br>**6a. Error de almacenamiento:** el sistema informa el fallo sin confirmar un registro exitoso. |
-| **Postcondiciones** | Estado del sistema después de finalizar el caso de uso (ej. categoría registrada y disponible para consulta). |
-| **Prioridad** | Alta / Media / Baja, según el requisito asociado. |
-| **Reglas de Negocio (RN)** | Restricciones y validaciones del dominio (ej. no duplicar nombres de categorías). |
-| **Observaciones** | Dependencias técnicas, requisitos no funcionales aplicables o consideraciones adicionales. |
+| **Código** | Código original del requisito en la matriz. |
+| **Versión** | 1.0 (Borrador / Revisión / Aprobado). |
+| **Fecha de creación** | DD/MM/AAAA. |
+| **Autor(es)** | Nombres y apellidos de los aprendices responsables. |
+| **Área funcional** | Área del sistema a la que pertenece el requisito. |
+| **Descripción** | Necesidad que atiende la funcionalidad y resultado esperado. |
+| **Usuarios y permisos** | Perfiles autorizados para acceder a la funcionalidad. |
+| **Condiciones previas** | Datos, permisos o estados necesarios para su funcionamiento. |
+| **Funcionamiento esperado** | Ejemplo: para crear una categoría (RF-CAT-01), el sistema recibe nombre, descripción y estado, valida que el nombre no esté duplicado y almacena el registro. |
+| **Validaciones y errores** | Tratamiento de datos inválidos, duplicidades, fallos de conexión o almacenamiento y accesos no autorizados, cuando corresponda. |
+| **Resultado esperado** | Estado de la información después de ejecutar correctamente la funcionalidad. |
+| **Prioridad** | Alta / Media / Baja, según la matriz. |
+| **Reglas de negocio (RN)** | Restricciones y condiciones aplicables a la funcionalidad. |
+| **Observaciones** | Dependencias técnicas, requisitos no funcionales y consideraciones adicionales. |
 ```
 
-Los flujos de la tabla son ejemplos de especificación derivados del requisito de categorías; deberán validarse antes de considerarse aprobados.
+Las especificaciones deberán validarse con la documentación de requisitos y el equipo de desarrollo antes de considerarse aprobadas.
 
 ---
 
-## 💡 5. Ejemplos Orientadores del Proyecto
+## 5. Funcionalidades de referencia del proyecto
 
-Los siguientes ejemplos se derivan de los requisitos de Página de Soporte Total. Son referencias para elaborar las fichas y diagramas; no constituyen una numeración definitiva de casos de uso ni archivos ya incorporados al repositorio.
+Los siguientes ejemplos corresponden a requisitos identificados en la matriz de Página de Soporte Total. Se conservan sus códigos originales para facilitar la trazabilidad.
 
-| Caso de uso orientador | Requisito funcional de referencia | Descripción |
+| Funcionalidad | Código de referencia | Descripción |
 | :--- | :--- | :--- |
 | Crear categoría | `RF-CAT-01` | Registrar nombre, descripción y estado de una categoría, evitando duplicidades. |
 | Registrar producto | `RFP-01` | Incorporar productos electrónicos con su descripción, precio y categoría. |
 | Registrar proveedor | `PV-RF-1` | Registrar la información básica de un proveedor. |
-| Registrar compra | `RF1` (Gestionar compras) | Registrar la compra de insumos y productos del establecimiento. |
+| Registrar compra | `RF1` (Gestionar compras) | Registrar compras de insumos y productos del establecimiento. |
 | Registrar venta | `VEN-RF-01` | Registrar las ventas realizadas y conservar su información en el sistema. |
-| Consultar métodos de pago | `MDP-RF-02` | Mostrar los métodos de pago activos disponibles para la operación contra entrega. |
-| Visualizar dispositivo | `V3D-RF-01` (hojas de Visualizador 2D y 3D) | Cargar y mostrar una representación del dispositivo en la modalidad correspondiente dentro del Visualizador. |
-| Interactuar con el dispositivo | `V3D-RF-03` (hojas de Visualizador 2D y 3D) | Utilizar los controles de interacción disponibles según la modalidad seleccionada. |
-| Consultar seguimiento de reparación | `RFC-5` (Compras, según la matriz) | Consultar el estado de una reparación: en reparación, finalizado o entregado. |
-
-La decisión de representar comportamientos mediante `<<include>>` o `<<extend>>` dependerá de la obligatoriedad y las condiciones establecidas en el flujo de cada caso de uso. La autenticación podrá ser una precondición cuando el actor ya deba contar con una sesión activa.
+| Consultar métodos de pago | `MDP-RF-02` | Mostrar los métodos de pago activos para operaciones contra entrega. |
+| Visualizar dispositivo | `V3D-RF-01` (Visualizador, hojas de ambas modalidades) | Cargar y mostrar una representación del dispositivo. |
+| Interactuar con el dispositivo | `V3D-RF-03` (Visualizador, hojas de ambas modalidades) | Utilizar los controles disponibles según la modalidad seleccionada. |
+| Consultar seguimiento de reparación | `RFC-5` (Compras, según la matriz) | Consultar el estado de la reparación: en reparación, finalizado o entregado. |
 
 ### Consideraciones de trazabilidad documental
 
-* La matriz de requisitos contiene códigos repetidos entre distintas áreas (por ejemplo, `V3D-RF-01` en ambas modalidades del Visualizador y `FAC-RF-01` en facturación y devolución). Mientras se unifica la codificación, se deberá indicar también el área u hoja de origen al citar un requisito ambiguo.
-* Se conservará **Visualizador** como nombre general del módulo; las modalidades 2D y 3D serán capacidades de este.
-* Las referencias heredadas a otros establecimientos o proyectos deberán revisarse en el IEEE y la matriz antes de aprobar sus especificaciones. No se considerarán nuevas funcionalidades por aparecer en una plantilla ajena al proyecto.
-* Los requisitos y códigos originales no se modificarán desde este README. Cualquier corrección de la matriz deberá gestionarse mediante control de versiones y validación del equipo.
+- Los códigos de requisitos se conservarán tal como aparecen en la matriz, incluyendo los prefijos históricos del Visualizador.
+- Cuando existan códigos repetidos, se identificará también el área u hoja de origen hasta que el equipo apruebe una codificación unificada.
+- Las referencias heredadas a otros proyectos deberán revisarse en los documentos de requisitos. No se incorporarán funcionalidades ajenas al alcance de Soporte Total sin validación.
+- Los cambios en los requisitos deberán documentarse y aprobarse mediante el procedimiento de trabajo del equipo.
 
 ---
 
-## ⚖️ 6. Criterios de Evaluación y Buenas Prácticas
+## 6. Criterios de calidad y buenas prácticas
 
-| Aspecto | Criterio de Aceptación (SENA) |
+| Aspecto | Criterio |
 | :--- | :--- |
-| **Consistencia** | Los nombres de los casos de uso deben iniciar con un **verbo en infinitivo** (ej. Registrar, Consultar, Modificar, Visualizar, Emitir). |
-| **Trazabilidad** | Todo caso de uso debe vincularse al menos a un requisito funcional de Página de Soporte Total, utilizando el código original y su módulo cuando sea necesario. |
-| **Completitud de Flujos** | El flujo normal debe describir en orden las acciones del actor y las respuestas del sistema. |
-| **Manejo de Errores** | Los flujos alternativos deben contemplar fallos de validación, cortes de red o denegaciones de permiso, según corresponda. |
-| **Claridad de Actores** | No confundir los roles externos con componentes internos del software, botones, formularios o bases de datos internas. |
+| **Consistencia** | Mantener una nomenclatura uniforme para funcionalidades, archivos, directorios y documentación. |
+| **Trazabilidad** | Relacionar las funcionalidades implementadas con los requisitos originales del proyecto. |
+| **Completitud funcional** | Verificar que las funcionalidades cumplan los resultados y condiciones definidos. |
+| **Manejo de errores** | Contemplar fallos de validación, conexión, almacenamiento y permisos cuando corresponda. |
+| **Claridad de responsabilidades** | Diferenciar los perfiles de usuario y las responsabilidades de cada componente de la aplicación. |
+| **Seguridad** | Restringir el acceso a información sensible y mantener las credenciales fuera del repositorio. |
+| **Mantenibilidad** | Organizar el código de manera coherente y conservar documentación técnica actualizada. |
+| **Control de versiones** | Registrar los cambios realizados y revisar su integración mediante Git y GitHub. |
+| **Validación** | Comprobar el cumplimiento de los requisitos y documentar los resultados de las pruebas. |
+
+Estos criterios orientan el desarrollo y mantenimiento del proyecto; no constituyen una ampliación oficial de los criterios de evaluación del instructor.
 
 ---
 
-## 👥 Equipo de Trabajo y Créditos
+## Equipo de trabajo y créditos
 
-* **Proyecto:** Página de Soporte Total.
-* **Cliente:** Jesús Briceño – Soporte Total.
-* **Equipo de desarrollo:** Grupo 3 – ADSO, ficha 3490984.
-  * Felipe Daniel Vargas Castro.
-  * William Andrés Popayán Cárdenas.
-  * Gabriel José Tamayo Pérez.
-* **Centro:** SENA Centro Minero – Regional Boyacá (Sogamoso, Colombia).
-* **Coordinación:** Área de Teleinformática, Sistemas y Software (ADSO).
-* **Vigencia:** Año 2026.
+- **Proyecto:** Página de Soporte Total.
+- **Cliente:** Jesús Briceño – Soporte Total.
+- **Equipo de desarrollo:** Grupo 3 – ADSO, ficha 3490984.
+  - Felipe Daniel Vargas Castro.
+  - William Andrés Popayán Cárdenas.
+  - Gabriel José Tamayo Pérez.
+- **Centro:** SENA Centro Minero – Regional Boyacá (Sogamoso, Colombia).
+- **Coordinación:** Área de Teleinformática, Sistemas y Software (ADSO).
+- **Vigencia:** Año 2026.
 
 ### Documentos de referencia
 
-* `IEEE830_GRUPO3_SOPORTE_TOTAL_PÁGINA.docx` – versión consultada en Google Drive, modificada el 22/11/2026.
-* `MATRIZ DE_REQUISITOS_GRUPO 3_  PÁGINA INTERACTIVA PARA VISUALIZACIÓN DE PROCESOS DE ARREGLO DESARME Y MODIFICACIÓN DE DISPOSITIVOS ELECTRÓNICOS.xlsx` – versión consultada en Google Drive, modificada el 20/11/2026.
-* README institucional de Especificación y Diagramación de Casos de Uso UML – SENA.
+- `IEEE830_GRUPO3_SOPORTE_TOTAL_PÁGINA.docx` – Especificación de Requisitos de Software, versión consultada del 22/11/2026.
+- `MATRIZ DE_REQUISITOS_GRUPO 3_  PÁGINA INTERACTIVA PARA VISUALIZACIÓN DE PROCESOS DE ARREGLO DESARME Y MODIFICACIÓN DE DISPOSITIVOS ELECTRÓNICOS.xlsx` – Matriz de requisitos, versión consultada del 20/11/2026.
 
 ---
 
