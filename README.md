@@ -199,9 +199,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | Campo | Detalle / Especificación |
 | :--- | :--- |
 | **Código** | `RNF-01`, `RnF-U-02`, `RNF-03`, `RNF-04`, `RNF-05`. |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Usuarios |
 | **Descripción** | Facilitar el acceso y la consulta de información sobre repuestos, servicios, existencias y seguimiento de reparación. |
 | **Usuarios y permisos** | Administrador y usuarios según M0. Los permisos individuales y la información de inventario visible al cliente requieren confirmación. |
@@ -218,9 +218,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | Campo | Detalle / Especificación |
 | :--- | :--- |
 | **Código** | `RF-CAT-01`, `RF-CAT-02`, `RF-CAT-03`. |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Categorías |
 | **Descripción** | Organizar los productos por categorías y facilitar su consulta y mantenimiento. |
 | **Usuarios y permisos** | Administrador y usuarios (matriz); permisos de escritura por precisar. |
@@ -237,9 +237,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | Campo | Detalle / Especificación |
 | :--- | :--- |
 | **Código** | `RFP-01`, `RFP-02`, `RFP-03`, `RFP-04`. |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026  |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Productos |
 | **Descripción** | Gestionar el catálogo de componentes electrónicos y consultar su disponibilidad, precio y comportamiento comercial. |
 | **Usuarios y permisos** | Administrador (fila inicial); la matriz menciona usuario para algunas consultas y operaciones, sin delimitar permisos. |
@@ -256,9 +256,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | Campo | Detalle / Especificación |
 | :--- | :--- |
 | **Código** | `PV-RF-1`, `PV-RF-2`, `PV-RF-3`, `PV-RF-4`, `PV-RF-5`, `PV-RF-6`. |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Proveedores |
 | **Descripción** | Mantener información de proveedores y facilitar el control y planificación de abastecimiento. |
 | **Usuarios y permisos** | Administrador o empleado autorizado; solamente administrador para precio de costo y condiciones de pago según `RNF-0-04`. |
@@ -275,9 +275,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | Campo | Detalle / Especificación |
 | :--- | :--- |
 | **Código** | M4: `RFC-1`, `RFC-2`, `RFC-4`, `RFC-5`. Especificación Requerimientos: `RF1`, `RF2`, `RF3`. |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026 . |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez . |
 | **Área funcional** | Compras |
 | **Descripción** | Registrar, consultar y mantener las compras de insumos y componentes del establecimiento, y facilitar pedidos de abastecimiento. |
 | **Usuarios y permisos** | Administrador (ambas hojas). |
@@ -294,9 +294,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | Campo | Detalle / Especificación |
 | :--- | :--- |
 | **Código** | `INV-RNF-01`, `INV-RNF-02`, `INV-RNF-03`, `INV-RNF-04`, `INV-RNF-05`, `INV-RNF-06`, `INV-RNF-07`. |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Inventario |
 | **Descripción** | Controlar existencias, características, entradas y salidas de componentes electrónicos, y consultar informes. |
 | **Usuarios y permisos** | Administrador o encargado de inventario; solo usuarios autorizados modifican existencias según `INV-RNF-08` de RNF. |
@@ -313,9 +313,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | Campo | Detalle / Especificación |
 | :--- | :--- |
 | **Código** | `INV-RNF-01`, `INV-RNF-02`, `INV-RNF-03`, `INV-RNF-04`, `INV-RNF-07`. |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026 . |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Alertas de inventario |
 | **Descripción** | Identificar necesidades de reposición mediante alertas de stock bajo o agotado, y gestionar su atención. |
 | **Usuarios y permisos** | Administrador o encargado de inventario según M6; alcance de permisos individuales por definir. |
@@ -333,8 +333,8 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | :--- | :--- |
 | **Código** | `VEN-RF-01` a `VEN-RF-06`. |
 | **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Ventas (POS) |
 | **Descripción** | Registrar las operaciones comerciales y facilitar la consulta de ventas e ingresos del establecimiento. |
 | **Usuarios y permisos** | Usuario (matriz); RNF identifica vendedor y exige autenticación para el módulo. El alcance de cada permiso está por confirmar. |
@@ -351,9 +351,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | Campo | Detalle / Especificación |
 | :--- | :--- |
 | **Código** | `MDP-RF-01`, `MDP-RF-02`, `MDP-RF-03`, `MDP-RF-04`. |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Métodos de pago |
 | **Descripción** | Gestionar los medios de pago admitidos por el establecimiento en operaciones contra entrega. |
 | **Usuarios y permisos** | Administrador o encargado de ventas; usuario para consultar medios activos, según la descripción de `MDP-RF-02`. |
@@ -369,9 +369,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 
 | Campo | Detalle / Especificación |
 | :--- | :--- |
-| **Código** | Facturación: `FAC-RF-01`, `FAC-RF-02`, `FAC-RF-03`, `FAC-RF-04`; Crear factura (fila sin código). |
+| **Código** | Facturación: `FAC-RF-01`, `FAC-RF-02`, `FAC-RF-03`, `FAC-RF-04`; Crear factura. |
 | **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
+| **Fecha de creación** | 12/12/2026. |
 | **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
 | **Área funcional** | Facturación y reportes |
 | **Descripción** | Consolidar la información de clientes, productos y servicios para generar facturas y consultar reportes y gastos. |
@@ -388,10 +388,10 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 
 | Campo | Detalle / Especificación |
 | :--- | :--- |
-| **Código** | Devolución: `FAC-RF-01`, `FAC-RF-02`, `FAC-RF-03`; Consultar devoluciones (fila sin código). |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Código** | Devolución: `FAC-RF-01`, `FAC-RF-02`, `FAC-RF-03`; Consultar devoluciones. |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Devoluciones |
 | **Descripción** | Registrar devoluciones y controlar su estado y efecto sobre las existencias. |
 | **Usuarios y permisos** | Administrador (matriz). |
@@ -408,9 +408,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | Campo | Detalle / Especificación |
 | :--- | :--- |
 | **Código** | `V3D-RF-01`, `V3D-RF-02`, `V3D-RF-03`, `V3D-RF-04` en M11 y M12; las ocho filas se consolidan en un solo módulo. |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Visualizador |
 | **Descripción** | Permitir consultar representaciones interactivas de dispositivos y sus componentes, con acceso a modalidades 2D y 3D en un solo módulo. |
 | **Usuarios y permisos** | Cliente y administrador (matriz); permisos de gestión de recursos por precisar. |
@@ -427,9 +427,9 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | Campo | Detalle / Especificación |
 | :--- | :--- |
 | **Código** | `RF-01`, `RF-01-2`, `RF-2`, `RF-3`. |
-| **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Versión** | 1.0. |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Seguridad |
 | **Descripción** | Proteger el acceso, recuperar credenciales, consultar cambios administrativos y evitar anuncios intrusivos. |
 | **Usuarios y permisos** | Administrador y usuarios según M13. Los permisos de bitácora y rectificación deben precisarse. |
@@ -447,8 +447,8 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | :--- | :--- |
 | **Código** | `RFC-5` (M4 Compras) y `RNF-04` (M0 Usuarios). Solicitudes de reparación: alcance complementario de la ERS, sin código independiente en la matriz vigente. |
 | **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Soporte y reparación |
 | **Descripción** | Facilitar la solicitud de reparación y el seguimiento de dispositivos electrónicos. |
 | **Usuarios y permisos** | Cliente/usuario para consulta; administrador para gestionar solicitudes según ERS. Técnicos beneficiarios según ERS; permisos específicos por confirmar. |
@@ -466,8 +466,8 @@ La presente sección desarrolla la plantilla de 14 campos para los 13 módulos r
 | :--- | :--- |
 | **Código** | `INV-RNF-06` (NoFuncionales, fila 11). No es un RF independiente. |
 | **Versión** | 1.0 (Borrador). |
-| **Fecha de creación** | 12/12/2026 (elaboración de esta ficha; no es la fecha original del requisito). |
-| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez (equipo del proyecto; autor individual por confirmar). |
+| **Fecha de creación** | 12/12/2026. |
+| **Autor(es)** | Felipe Daniel Vargas Castro, William Andrés Popayán Cárdenas y Gabriel José Tamayo Pérez. |
 | **Área funcional** | Copias de seguridad |
 | **Descripción** | Proteger la información del sistema y favorecer la disponibilidad y recuperación de datos. |
 | **Usuarios y permisos** | Administrador (RNF); equipo autorizado de desarrollo/operación según la organización técnica del README. |
@@ -487,7 +487,7 @@ Los siguientes requisitos corresponden a la hoja `NoFuncionales` de la matriz vi
 | :--- | :--- | :--- |
 | `INV-RNF-01` | Tiempo de respuesta, El sistema debe mostrar consultas y actualizaciones de inventario en un máximo de 2–3 segundos. | Alta |
 | `VEN-RNF-02` | Registro inmediato. La venta debe quedar registrada en la BD inmediatamente después de confirmar. | Alta |
-| `V3D-RNF-04` | Flujo simple. La prueba virtual (término de la matriz; alcance por confirmar) debe iniciarse en menos de 3 clics. | Alta |
+| `V3D-RNF-04` | Flujo simple. La prueba virtual debe iniciarse en menos de 3 clics. | Alta |
 | `V3D-RNF-05` | Renderizado rápido. El modelo 3D debe cargar y renderizarse en menos de 3 segundos en dispositivos de gama media. | Alta |
 | `INV-RNF-06` | Disponibilidad y Backups, El sistema debe estar disponible mínimo el 96% del horario laboral y generar copias de seguridad automáticas. | Alta |
 | `VEN-RNF-07` | Control de acceso. El sistema debe requerir autenticación exclusiva para ingresar al módulo. | Alta |
@@ -499,7 +499,7 @@ Los siguientes requisitos corresponden a la hoja `NoFuncionales` de la matriz vi
 | `V3D-RNF-12` | Fidelidad visual. Colores y texturas deben tener precisión mínima del 90% respecto al producto real. | Media |
 | `INV-RNF-13` | Facilidad de uso. La interfaz debe ser clara y simple, permitiendo uso sin capacitación avanzada. | Media |
 | `VEN-RNF-14` | Navegadores soportados. El módulo debe funcionar en Chrome, Firefox y Edge. | Media |
-| `INV-RNF-15` | Multidispositivo. Debe funcionar en PC, portátiles y celulares utilizados en el establecimiento (referencia a la óptica en la fuente, pendiente de corrección). | Media |
+| `INV-RNF-15` | Multidispositivo. Debe funcionar en PC, portátiles y celulares utilizados en el establecimiento. | Media |
 | `V3D-RNF-16` | Compatible con navegadores. Debe funcionar correctamente al menos en Chrome y dispositivos móviles recientes. | Media |
 | `FAC-RNF-17` | Navegadores. El sistema debe ser compatible con Chrome y Edge. | Alta |
 
